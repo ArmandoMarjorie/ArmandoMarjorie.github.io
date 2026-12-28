@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de développeuse. Programmation, simulation 3D, projets interactifs.">
+  <title>Marjorie Armando - Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- MENU -->
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#accueil" aria-label="Retour à l'accueil">Marjorie Armando</a>
+      <nav aria-label="Menu principal">
+        <a href="#projets">Mes projets</a>
+        <a href="#backgrounds">Backgrounds</a>
+        <a href="#apropos">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="container">
+        <span class="eyebrow"><span class="dot"></span> Développement · Simulation · Interaction</span>
+        <h1>TODO titre.</span></h1>
+        <p>TODO présentation</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projets">Découvrir mes projets <span aria-hidden="true">&nbsp;↘</span></a>
+          <a class="button" href="#apropos">Voir mon CV</a>
+          <a class="button" href="#apropos">En savoir plus</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="projets">
+      <div class="container">
+
+        <div class="section-heading">
+          <div>
+            <h2>Mes projets</h2>
+            <p class="section-intro">Quelques projets personnels et professionnels.</p>
+          </div>
+          <div class="hero-actions">
+            <a class="button primary" href="https://github.com/ArmandoMarjorie" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+              Mon compte GitHub <i class="fa-brands fa-github"></i>
+            </a> 
+          </div>
+        </div>
+
+        <div class="project-grid">
+
+          <!-- PROJET : DEVELOP AT UBISOFT -->
+          <article class="project">
+            <!--<div class="project-top"><div class="project-icon">⌘</div><span class="project-type">Architecture logicielle</span></div>-->
+            <h3>Star Cat</h3>
+            <p>Projet en cours. Jeu développé en C++ avec le framework SFML pour le programme Develop At Ubisoft.</p>
+            <div class="tags">
+              <span class="tag">C++ 20</span>
+              <span class="tag">SFML</span>
+              <span class="tag">CMake</span>
+              <span class="tag">Design patterns</span>
+              <span class="tag">Develop At Ubisoft</span>
+            </div>
+            <a class="project-link" href="https://github.com/ArmandoMarjorie/StarCat" target="_blank" rel="noopener noreferrer">Voir sur GitHub ↗</a>
+            <a class="project-link" href="https://www.ubisoft.com/en-us/company/careers/interns-graduates/develop-at-ubisoft" target="_blank" rel="noopener noreferrer">+ d'infos sur Develop At Ubisoft ↗</a>
+          </article>
+
+          <!-- PROJET : MA THESE -->
+          <article class="project">
+            <!--<div class="project-top"><div class="project-icon">◎</div><span class="project-type">Simulation 3D</span></div>-->
+            <h3>Agents virtuels pédagogiques 3D</h3>
+            <p>Conception et développement d'agents virtuels interactifs destinés à améliorer les performances de collégiens dans des exercices de mathématiques. Développé avec Unity et C#, ma thèse explore comment le genre, les comportements verbaux et non verbaux d'un personnage virtuel peuvent influencer l'expérience et les performances des élèves. Le dispositif a été évalué dans le cadre d'études expérimentales en milieu scolaire.</p>
+            <div class="tags">
+              <span class="tag">Unity</span>
+              <span class="tag">C#</span>
+              <span class="tag">Agents virtuels 3D</span>
+              <span class="tag">Interaction humain-machine</span>
+              <span class="tag">Recherche interdisciplinaire</span>
+              <span class="tag">Analyses statistiques</span>
+            </div>
+            <a class="project-link" href="https://theses.fr/2024AIXM0216" target="_blank" rel="noopener noreferrer">Voir ma thèse ↗</a>
+            <a class="project-link" href="https://scholar.google.com/citations?user=CgG431UAAAAJ" target="_blank" rel="noopener noreferrer">Voir mes publications ↗</a>
+          </article>
+
+          <!-- PROJET : BOIDS -->
+          <article class="project">
+            <!--<div class="project-top"><div class="project-icon">◎</div><span class="project-type">Simulation 3D</span></div>-->
+            <h3>Boids</h3>
+            <p>Simulation 3D en temps réel du comportement collectif d’oiseaux. Développé sur Unity, avec une version CPU et une version GPU utilisant un Compute Shader en HLSL. Architecture MVC.</p>
+            <div class="tags">
+              <span class="tag">Unity</span>
+              <span class="tag">C#</span>
+              <span class="tag">HLSL</span>
+              <span class="tag">GPU</span>
+              <span class="tag">Algèbre linéaire</span>
+            </div>
+            <a class="project-link" href="https://github.com/ArmandoMarjorie/Boids" target="_blank" rel="noopener noreferrer">Voir sur GitHub ↗</a>
+          </article>
+
+          <!-- PROJET : CHILD IAT -->
+          <article class="project">
+            <!--<div class="project-top"><div class="project-icon">◇</div><span class="project-type">Jeu 2D</span></div>-->
+            <h3>Test d'Associations Implicites (TAI, ou IAT)</h3>
+            <p>Version en ligne du TAI en français pour enfants, conçue pour la recherche expérimentale auprès des enfants. 
+            J'ai également codé la version pour adultes utilisée par Aix-Marseille Université pour sensibiliser aux biais de genre.</p>
+            <div class="tags">
+              <span class="tag">HTML</span>
+              <span class="tag">PHP</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">CSS</span>
+              <span class="tag">Collecte de data</span>
+            </div>
+            <a class="project-link" href="https://github.com/ArmandoMarjorie/French_child_IAT" target="_blank" rel="noopener noreferrer">Voir sur GitHub ↗</a>
+          </article>
+
+          <!-- PROJET : HOPITAL LA TIMONE -->
+          <article class="project">
+            <h3>Système de suivi des pratiques d'hygiène des mains</h3>
+            <p>Développement en C++ d'un outil de recueil des pratiques d'hygiène des mains au sein de l'hôpital de la Timone. Ce projet répondait à un besoin concret de suivi des pratiques des professionnels de santé en milieu hospitalier.</p>
+            <div class="tags">
+              <span class="tag">C++</span>
+              <span class="tag">Collecte de data</span>
+              <span class="tag">Analyses statistiques</span>
+            </div>
+            <a class="project-link" href="https://github.com/lpc-cnrs-amu/handwash" target="_blank" rel="noopener noreferrer">Voir sur GitHub ↗</a>
+            <a class="project-link" href="https://www.sciencedirect.com/science/article/pii/S0195670121000992" target="_blank" rel="noopener noreferrer">Voir la publication ↗</a>
+          </article>
+
+          <!-- PROJET : GOOGLE NGRAMS -->
+          <article class="project">
+            <h3>Traitement parallèle de 3 To de données textuelles</h3>
+            <p>Développement en C++ d'un outil d'analyse de grands volumes de données textuelles issus de Google Ngrams, représentant environ 3 To de données. Conception de l'outil et implémentation d'algorithmes de traitement parallélisé et multithreadés afin de traiter efficacement les données.</p>
+            <div class="tags">
+              <span class="tag">C++</span>
+              <span class="tag">Programmation parallèle</span>
+              <span class="tag">Traitement de données à grande échelle</span>
+            </div>
+            <a class="project-link" href="https://github.com/lpc-cnrs-amu/N-word-frequency" target="_blank" rel="noopener noreferrer">Voir sur GitHub ↗</a>
+            <a class="project-link" href="https://hal.science/hal-03840777v1" target="_blank" rel="noopener noreferrer">Voir la publication ↗</a>
+          </article>
+
+          <!-- PROJET : TOWER DEFENSE -->
+          <article class="project">
+            <h3>Tower Defense</h3>
+            <p>Projet en cours. Prototype en C++ et Qt : grille isométrique, déplacement des personnages et bases d’un système de tower defense.</p>
+            <div class="tags">
+              <span class="tag">C++ 20</span>
+              <span class="tag">Qt 6</span>
+            </div>
+            <a class="project-link" href="https://github.com/ArmandoMarjorie/PokemonTowerDefense" target="_blank" rel="noopener noreferrer">Voir sur GitHub ↗</a>
+          </article>
+
+
+        </div>
+      </div>
+    </section>
+
+    <section id="backgrounds">
+      <div class="container">
+
+        <div class="section-heading">
+          <div>
+            <h2>Backgrounds</h2>
+          </div>
+          <div class="hero-actions">
+            <a class="button primary" href="data/cv/CV.pdf" class="cv-button">
+              Voir mon CV
+            </a> 
+          </div>
+        </div>
+
+        <div class="background-grid">
+
+          <!-- EXP. PRO -->
+          <div class="info-panel">
+            <h3>Expériences professionnelles</h3>
+            <div class="timeline">
+
+              <div class="timeline-item">
+                <small>2026 — 2027</small>
+                <strong>Ubisoft Programmer Mentee</strong>
+                <p>Ubisoft Ivory Tower, Lyon.</p>
+                <p>TODO</p>
+              </div>
+
+              <div class="timeline-item">
+                <small>2025 — </small>
+                <strong>Projets personnels</strong>
+                <p>TODO</p>
+              </div>
+
+              <div class="timeline-item">
+                <small>2020 — 2024</small>
+                <strong>Doctorante en informatique</strong>
+                <p>Laboratoire d'Informatique et des Systèmes, Marseille.</p>
+                <p>TODO</p>
+              </div>
+
+              <div class="timeline-item">
+                <small>2019 — 2020</small>
+                <strong>Ingénieure d’études informatique</strong>
+                <p>Laboratoire de Psychologie Cognitive, Marseille.</p>
+                <p>Développement d’outils logiciels pour la recherche, traitement de données et applications expérimentales.</p>
+                <p>TODO.</p>
+              </div>
+
+              <div class="timeline-item">
+                <small>2018</small>
+                <strong>Stagiaire + ingénieure d'études</strong>
+                <p>Laboratoire d'Informatique et des Systèmes, équipe Traitement Automatique du Langage Ecrit et Parlé, Marseille.</p>
+                <p>TODO.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- DIPLOMES -->
+          <div class="info-panel">
+            <h3>Diplômes</h3>
+            <div class="timeline">
+
+              <div class="timeline-item">
+                <small>2020 — 2024</small>
+                <strong>Doctorat en informatique</strong>
+                <p>Aix-Marseille Université.</p>
+                <p>"Améliorer les performances des enfants en mathématiques : un agent virtuel pédagogique pour lutter contre les effets de menace du stéréotype."</p>
+              </div>
+
+              <div class="timeline-item">
+                <small>2016 — 2018</small>
+                <strong>Master en informatique fondamentale</strong>
+                <p>Aix-Marseille Université.</p>
+                <p>Stage en traitement automatique des langues.</p>
+              </div>
+
+              <div class="timeline-item">
+                <small>2013 — 2016</small>
+                <strong>Licence en informatique</strong>
+                <p>Aix-Marseille Université.</p>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- HARD SKILLS -->
+          <div class="info-panel">
+            <h3>Hard skills</h3>
+            <div class="skill-list">
+              <span class="skill">C/C++</span>
+              <span class="skill">C#</span>
+              <span class="skill">Python</span>
+              <span class="skill">HTML / CSS / JS</span>
+              <span class="skill">HLSL</span>
+              <span class="skill">SQL</span>
+              <span class="skill">LaTeX</span>
+              <span class="skill">Keras/TensorFlow</span>
+              <span class="skill">Pandas</span>
+              <span class="skill">Qt</span>
+              <span class="skill">Unity</span>
+              <span class="skill">Git</span>
+              <span class="skill">Visual Studio</span>
+            </div>
+            <p style="margin-top:1.4rem;font-size:.9rem;">Domaines d’intérêt : simulation 3D, applications interactives, expérimentation utilisateur.</p>
+          </div>
+
+          <!-- SOFT SKILLS -->
+          <div class="info-panel">
+            <h3>Soft skills</h3>
+            <div class="skill-list">
+              <span class="skill">TODO</span>
+            </div>
+          </div>
+
+        </div>
+
+
+          <!-- AUTRES -->
+          <div class="info-panel">
+            <h3>Autres</h3>
+            TODO
+          </div>
+
+      </div>
+    </section>
+
+    <section id="apropos">
+      <div class="container">
+        <div class="about-box">
+          <div>
+            <h2>Contact</h2>
+            <p>Je suis en recherche active d'emploi. Mon activité actuelle (mentorée chez Ubisoft) est compatible avec un travail à temps plein. </br>
+            N'hésitez pas à me contacter !</p>
+            <div class="social-links">
+              <a href="https://github.com/ArmandoMarjorie" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+                <i class="fa-brands fa-github"></i>
+              </a>
+
+              <a href="https://www.linkedin.com/in/marjorie-armando-97a604173/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+
+              <a href="mailto:marjorie.armando@gmail.com" aria-label="E-mail" title="E-mail">
+                <i class="fa-solid fa-envelope"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="text-align: center;">
+      <span>Portfolio personnel de Marjorie Armando © <span id="year"></span></span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
