@@ -412,6 +412,90 @@ h2 {
 }
 
 /* =========================
+   Backgrounds et parcours : catégorie "Autres"
+   ========================= */
+
+
+/* Panneaux déroulants */
+.dropdown-panel {
+    margin-top: 12px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background-color: var(--panel);
+    overflow: hidden;
+    transition: background-color 0.3s ease;
+}
+
+/* Titre cliquable */
+.dropdown-panel summary {
+    padding: 16px 20px;
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--text);
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    transition: background-color 0.3s ease;
+}
+
+/* Masque le marqueur par défaut */
+.dropdown-panel summary::-webkit-details-marker {
+    display: none;
+}
+
+/* Petite flèche */
+.dropdown-panel summary::after {
+    content: "+";
+    font-size: 1.4rem;
+    color: var(--accent);
+    transition: transform 0.3s ease;
+}
+
+/* Flèche lorsque le panneau est ouvert */
+.dropdown-panel[open] summary::after {
+    content: "−";
+}
+
+/* Survol */
+.dropdown-panel summary:hover {
+    background-color: var(--panel-2);
+}
+
+/* Contenu du panneau */
+.dropdown-content {
+    padding: 4px 20px 20px;
+    color: var(--muted);
+    line-height: 1.7;
+    border-top: 1px solid var(--border);
+}
+
+.dropdown-content p {
+    margin: 14px 0 0;
+}
+
+.dropdown-content ul {
+    padding-left: 22px;
+    margin-bottom: 0;
+}
+
+.dropdown-content li {
+    margin-top: 8px;
+}
+
+.dropdown-content a {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.dropdown-content a:hover {
+    color: var(--accent-2);
+}
+
+
+/* =========================
    Chronologie
    ========================= */
 
